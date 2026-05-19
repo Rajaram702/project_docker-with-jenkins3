@@ -9,6 +9,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class ControllerMgmt {
 	     @GetMapping("/bikes")
           public ResponseEntity<String> getBikes(){
-        	 return  new  ResponseEntity<String>("Hii everyone, my favourite bike is GT 650",HttpStatus.OK);
+        	 return  new  ResponseEntity<String>("Hii beb, my favourite bike is GT 650",HttpStatus.OK);
           }
 }
